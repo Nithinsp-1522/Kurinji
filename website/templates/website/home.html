@@ -1,0 +1,456 @@
+{% extends "website/base.html" %}
+
+
+{% block title %}
+Kurinji Dance Team | Dance. Passion. Energy.
+{% endblock %}
+
+
+{% block content %}
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content container">
+
+        <div class="hero-text">
+
+            <p class="eyebrow">
+                KURINJI DANCE TEAM
+            </p>
+
+            <h1>
+                DANCE.
+                <br>
+
+                PASSION.
+                <br>
+
+                <span>ENERGY.</span>
+            </h1>
+
+            <p class="hero-description">
+
+                United by passion, driven by performance.
+                We bring stories to life through dance.
+
+            </p>
+
+
+            <div class="hero-buttons">
+
+                <a
+                    href="#upcoming"
+                    class="btn btn-primary"
+                >
+                    DISCOVER MORE
+                </a>
+
+
+                <a
+                    href="{% url 'gallery' %}"
+                    class="btn btn-outline"
+                >
+                    VIEW GALLERY
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- CAROUSEL INDICATORS -->
+
+    <div class="carousel-dots">
+
+        <span class="active"></span>
+
+        <span></span>
+
+        <span></span>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     UPCOMING PROGRAM
+========================= -->
+
+<section
+    class="upcoming-section"
+    id="upcoming"
+>
+
+    <div class="container upcoming-grid">
+
+
+        <!-- INFORMATION -->
+
+        <div class="upcoming-info">
+
+            <p class="section-label">
+                WHAT'S NEXT
+            </p>
+
+            <h2>
+                Upcoming <span>Program</span>
+            </h2>
+
+            <div class="section-line"></div>
+
+
+            <h3>
+                ANNUAL DANCE SHOW 2026
+            </h3>
+
+
+            <div class="program-detail">
+
+                <span>📅</span>
+
+                <p>
+                    15 August 2026
+                </p>
+
+            </div>
+
+
+            <div class="program-detail">
+
+                <span>⏰</span>
+
+                <p>
+                    06:00 PM Onwards
+                </p>
+
+            </div>
+
+
+            <div class="program-detail">
+
+                <span>📍</span>
+
+                <p>
+                    City Cultural Center, Chennai
+                </p>
+
+            </div>
+
+
+            <a
+                href="{% url 'contact' %}"
+                class="btn btn-primary"
+            >
+                CONTACT US
+            </a>
+
+        </div>
+
+
+        <!-- IMAGE -->
+
+        <div class="upcoming-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?auto=format&fit=crop&w=1200&q=80"
+                alt="Dance performance"
+            >
+
+            <div class="image-glow"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     WHY KURINJI
+========================= -->
+
+<section class="values-section">
+
+    <div class="container">
+
+
+        <div class="center-heading">
+
+            <p class="section-label">
+                WHY KURINJI?
+            </p>
+
+            <h2>
+                More Than Just <span>Dance</span>
+            </h2>
+
+        </div>
+
+
+        <div class="values-grid">
+
+
+            <!-- PASSION -->
+
+            <div class="value-card">
+
+                <div class="value-icon">
+                    ♡
+                </div>
+
+                <h3>
+                    PASSION
+                </h3>
+
+                <p>
+                    We love what we do and put our heart
+                    into every performance.
+                </p>
+
+            </div>
+
+
+            <!-- TEAMWORK -->
+
+            <div class="value-card">
+
+                <div class="value-icon">
+                    ♟
+                </div>
+
+                <h3>
+                    TEAMWORK
+                </h3>
+
+                <p>
+                    Together we create something bigger
+                    than ourselves.
+                </p>
+
+            </div>
+
+
+            <!-- DISCIPLINE -->
+
+            <div class="value-card">
+
+                <div class="value-icon">
+                    ✦
+                </div>
+
+                <h3>
+                    DISCIPLINE
+                </h3>
+
+                <p>
+                    Dedication, practice and consistency
+                    make us stronger.
+                </p>
+
+            </div>
+
+
+            <!-- PERFORMANCE -->
+
+            <div class="value-card">
+
+                <div class="value-icon">
+                    ◆
+                </div>
+
+                <h3>
+                    PERFORMANCE
+                </h3>
+
+                <p>
+                    We don't just dance.
+                    We create unforgettable moments.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     GALLERY PREVIEW
+========================= -->
+
+<section
+    class="gallery-section"
+    id="gallery"
+>
+
+    <div class="container">
+
+
+        <div class="gallery-heading">
+
+            <div>
+
+                <p class="section-label">
+                    OUR MEMORIES
+                </p>
+
+                <h2>
+                    Latest From <span>Gallery</span>
+                </h2>
+
+            </div>
+
+
+            <a
+                href="{% url 'gallery' %}"
+                class="btn btn-outline"
+            >
+                VIEW ALL
+            </a>
+
+        </div>
+
+
+        <div class="gallery-grid">
+
+
+            <div class="gallery-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1547036967-23d11aacaee0?auto=format&fit=crop&w=900&q=80"
+                    alt="Dance performance"
+                >
+
+            </div>
+
+
+            <div class="gallery-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?auto=format&fit=crop&w=900&q=80"
+                    alt="Dance performance"
+                >
+
+            </div>
+
+
+            <div class="gallery-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=900&q=80"
+                    alt="Dance performance"
+                >
+
+            </div>
+
+
+            <div class="gallery-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=900&q=80"
+                    alt="Dance performance"
+                >
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     VIDEO
+========================= -->
+
+<section class="video-section">
+
+    <div class="video-background"></div>
+
+
+    <div class="container video-content">
+
+        <p class="section-label">
+            WATCH US PERFORM
+        </p>
+
+        <h2>
+            Feel The <span>Energy</span>
+        </h2>
+
+        <p>
+            Experience the rhythm, movement and passion
+            behind every Kurinji performance.
+        </p>
+
+
+        <button
+            class="play-button"
+            type="button"
+            aria-label="Play Kurinji performance video"
+        >
+            ▶
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     CONTACT CTA
+========================= -->
+
+<section class="contact-cta">
+
+    <div class="container contact-cta-inner">
+
+
+        <div>
+
+            <p class="section-label">
+                LET'S CREATE SOMETHING
+            </p>
+
+            <h2>
+                Have an Event <span>in Mind?</span>
+            </h2>
+
+            <p>
+                Let's make it unforgettable together.
+            </p>
+
+        </div>
+
+
+        <a
+            href="{% url 'contact' %}"
+            class="btn btn-light"
+        >
+            CONTACT US
+        </a>
+
+    </div>
+
+</section>
+
+
+{% endblock %}

@@ -1,0 +1,147 @@
+{% extends "website/base.html" %}
+
+
+{% block title %}
+Contact | Kurinji Dance Team
+{% endblock %}
+
+
+{% block content %}
+
+<section class="page-hero">
+
+    <div class="container">
+
+        <p class="section-label">
+            GET IN TOUCH
+        </p>
+
+        <h1>
+            Contact <span>Kurinji</span>
+        </h1>
+
+        <p>
+            We'd love to hear from you.
+        </p>
+
+    </div>
+
+</section>
+
+
+<section class="contact-section">
+
+    <div class="container contact-grid">
+
+
+        <!-- CONTACT INFORMATION -->
+
+        <div class="contact-info">
+
+            <p class="section-label">
+                CONNECT WITH US
+            </p>
+
+            <h2>
+                Let's Create Something
+                <span>Unforgettable.</span>
+            </h2>
+
+            <p>
+                Have an event, collaboration or performance
+                opportunity? Get in touch with the Kurinji team.
+            </p>
+
+
+            <div class="contact-detail">
+
+                <strong>
+                    PHONE
+                </strong>
+
+                <p>
+                    +91 98765 43210
+                </p>
+
+            </div>
+
+
+            <div class="contact-detail">
+
+                <strong>
+                    EMAIL
+                </strong>
+
+                <p>
+                    info@kurinjidance.com
+                </p>
+
+            </div>
+
+
+            <div class="contact-detail">
+
+                <strong>
+                    LOCATION
+                </strong>
+
+                <p>
+                    Chennai, Tamil Nadu
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- CONTACT FORM -->
+
+        <div class="contact-form-wrapper">
+
+            <form method="post">
+
+                {% csrf_token %}
+
+                <input
+                    type="text"
+                    name="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    name="phone"
+                    placeholder="Phone Number"
+                >
+
+                <textarea
+                    name="message"
+                    rows="6"
+                    placeholder="Your Message"
+                    required
+                ></textarea>
+
+                <button
+                    type="submit"
+                    class="btn btn-primary"
+                >
+                    SEND MESSAGE
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

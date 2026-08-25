@@ -1,0 +1,133 @@
+{% extends "website/base.html" %}
+
+
+{% block title %}
+Join Us | Kurinji Dance Team
+{% endblock %}
+
+
+{% block content %}
+
+<section class="page-hero">
+
+    <div class="container">
+
+        <p class="section-label">
+            BECOME PART OF KURINJI
+        </p>
+
+        <h1>
+            Join <span>Us</span>
+        </h1>
+
+        <p>
+            Bring your passion. Find your rhythm.
+        </p>
+
+    </div>
+
+</section>
+
+
+<section class="join-section">
+
+    <div class="container join-grid">
+
+
+        <!-- INFORMATION -->
+
+        <div class="join-info">
+
+            <p class="section-label">
+                WHY JOIN KURINJI?
+            </p>
+
+            <h2>
+                Dance With <span>Us.</span>
+            </h2>
+
+            <p>
+                If you love dance, performance and being part
+                of a creative team, we'd love to hear from you.
+            </p>
+
+
+            <ul>
+
+                <li>
+                    Passion for dance
+                </li>
+
+                <li>
+                    Willingness to learn
+                </li>
+
+                <li>
+                    Team spirit
+                </li>
+
+                <li>
+                    Commitment to practice
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <!-- JOIN FORM -->
+
+        <div class="join-form-wrapper">
+
+            <form method="post">
+
+                {% csrf_token %}
+
+                <input
+                    type="text"
+                    name="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    name="phone"
+                    placeholder="Phone Number"
+                    required
+                >
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Email Address"
+                >
+
+                <input
+                    type="text"
+                    name="experience"
+                    placeholder="Dance Style / Experience"
+                >
+
+                <textarea
+                    name="message"
+                    rows="6"
+                    placeholder="Tell us about yourself"
+                ></textarea>
+
+                <button
+                    type="submit"
+                    class="btn btn-primary"
+                >
+                    APPLY TO JOIN
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
